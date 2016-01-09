@@ -4,7 +4,7 @@
 
 `ip addr add 10.6.0.1/24 dev tun6`
 
-#`ip link set dev tun6 mtu 1400`
+`#ip link set dev tun6 mtu 1400`
 
 `ip link set dev tun6 up`
 
